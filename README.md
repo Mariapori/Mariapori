@@ -12,14 +12,7 @@ and enjoying write code.
 
 ## 🛠 Skills
 Javascript, HTML, CSS, C#, PHP, Python,
-React, Java, Mobile Development, Web Development, SQL, Entity Framework, ASP.NET MVC, Blazor, WebForms
-
-
-
-## 💻 Hardware
-# Apple Macbook Pro M5 (2025)
-RAM: 16GB
-
+React, Java, Mobile Development, Web Development, SQL, Entity Framework, ASP.NET MVC, Blazor, WebForms, AI Assisted, Agentic Software Development 
 
 
 ## ⛳ Hobbies
